@@ -64,9 +64,9 @@ export default function TrendingArticles({ title, articles }: TrendingArticlesPr
               horizontal: 'right'
             }}
           >
-            <MenuItem onClick={handleClose}>Today</MenuItem>
-            <MenuItem onClick={handleClose}>This Month</MenuItem>
-            <MenuItem onClick={handleClose}>This Year </MenuItem>
+            <MenuItem onClick={handleClose}>Hoje</MenuItem>
+            <MenuItem onClick={handleClose}>Este Mês</MenuItem>
+            <MenuItem onClick={handleClose}>Este Ano</MenuItem>
           </Menu>
         </>
       }

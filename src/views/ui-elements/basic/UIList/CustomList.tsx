@@ -56,7 +56,7 @@ export default function CustomList() {
         </Grid>
         <Grid>
           <Typography variant="subtitle2" sx={{ color: 'success.dark' }}>
-            10% Profit
+            10% Lucro
           </Typography>
         </Grid>
       </Grid>
@@ -118,7 +118,7 @@ export default function CustomList() {
         </Grid>
         <Grid>
           <Typography variant="subtitle2" sx={{ color: 'success.dark' }}>
-            10% Profit
+            10% Lucro
           </Typography>
         </Grid>
       </Grid>

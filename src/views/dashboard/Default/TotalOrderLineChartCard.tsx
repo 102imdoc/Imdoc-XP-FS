@@ -22,7 +22,7 @@ import SkeletonTotalOrderCard from 'ui-component/cards/Skeleton/EarningCard';
 import LocalMallOutlinedIcon from '@mui/icons-material/LocalMallOutlined';
 import ArrowDownwardIcon from '@mui/icons-material/ArrowDownward';
 
-// ==============================|| DASHBOARD - TOTAL ORDER LINE CHART CARD ||============================== //
+// ==============================|| DASHBOARD - TOTAL ORDER (Pedido Total) LINE CHART CARD ||============================== //
 
 interface TotalOrderLineChartCardProps {
   isLoading: boolean;

@@ -84,12 +84,7 @@ export default function PrivacyPolicy() {
                   </li>
                 </ul>
                 <Typography>
-                  Demos may use “cookies” to enhance your experience with the Website. A cookie is a small text file that is stored in your
-                  computer so that the Website can recognize you and keep track of your preferences. Use of cookies help to measure
-                  aggregate web statistics, such as collecting the number of Users to the Website, the number of repeat Users and the most
-                  popular webpages, to serve relevant content to a User as he/she browses the Internet, and for other purposes. You may
-                  choose to set your web browser to refuse cookies, or to alert you when cookies are being sent. If you do so, however, some
-                  parts of the Website may not function properly.
+                  As demonstrações podem utilizar "cookies" para melhorar a sua experiência com o Website. Um cookie é um pequeno ficheiro de texto que é armazenado no seu computador para que o Website o possa reconhecer e monitorizar as suas preferências. A utilização de cookies ajuda a medir estatísticas agregadas da web, como a recolha do número de Utilizadores do Website, o número de Utilizadores recorrentes e as páginas web mais populares, para fornecer conteúdo relevante a um Utilizador enquanto este navega na Internet e para outros fins. Pode optar por configurar o seu navegador para recusar cookies ou para o alertar quando estes estiverem a ser enviados. Se o fizer, no entanto, algumas partes do Website poderão não funcionar corretamente.
                 </Typography>
                 <Typography variant="h3">Personally identifiable information</Typography>
                 <Typography>

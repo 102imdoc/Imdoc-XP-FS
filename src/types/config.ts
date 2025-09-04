@@ -3,7 +3,7 @@ import { MenuOrientation, ThemeDirection, ThemeMode } from 'config';
 
 export type FontFamily = `'Inter', sans-serif` | `'Poppins', sans-serif` | `'Roboto', sans-serif`;
 export type PresetColor = 'default' | 'theme1' | 'theme2' | 'theme3' | 'theme4' | 'theme5' | 'theme6';
-export type I18n = 'en' | 'fr' | 'ro' | 'zh'; // 'en' - English, 'fr' - French, 'ro' - Romanian, 'zh' - Chinese
+export type I18n = 'en' | 'fr' | 'ro' | 'pt'; // 'en' - English, 'fr' - French, 'ro' - Romanian, 'pt' - Poruguês
 
 export type ConfigProps = {
   /**
@@ -72,7 +72,7 @@ export type ConfigProps = {
    * 'en' (default)
    * 'fr'
    * 'ro'
-   * 'zh'
+   * 'pt'
    */
   i18n: I18n;
 

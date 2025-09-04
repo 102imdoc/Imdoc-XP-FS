@@ -137,7 +137,7 @@ export default function FrameworkSection() {
           <Typography variant="body2" align="center" sx={{ pt: 1 }}>
             Cada estrutura é vendida separadamente em diferentes plataformas. Clique para{' '}
             <Link href="https://codedthemes.gitbook.io/berry/berry-eco-system" target="_blank" underline="hover">
-              learn more.
+              saiba mais.
             </Link>
           </Typography>
         </Stack>

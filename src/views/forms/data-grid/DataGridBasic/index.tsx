@@ -38,7 +38,7 @@ const columns: GridColDef<(typeof rows)[number]>[] = [
 // table rows
 const rows: GridRowsProp = [
   { id: 1, lastName: 'Snow', firstName: 'Jon', age: 35 },
-  { id: 2, lastName: 'Lancaster', firstName: 'Cersei', age: 42 },
+  { id: 2, lastName: 'Lancaster', firstName: 'Gilbert', age: 42 },
   { id: 3, lastName: 'Lancaster', firstName: 'Jaime', age: 45 },
   { id: 4, lastName: 'Stark', firstName: 'Arya', age: 16 },
   { id: 5, lastName: 'Targaryen', firstName: 'Daenerys', age: null },

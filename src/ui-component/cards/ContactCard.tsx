@@ -86,9 +86,9 @@ export default function ContactCard({ avatar, contact, email, name, location, on
                     horizontal: 'right'
                   }}
                 >
-                  <MenuItem onClick={handleClose}> Today</MenuItem>
-                  <MenuItem onClick={handleClose}> This Month</MenuItem>
-                  <MenuItem onClick={handleClose}> This Year </MenuItem>
+                  <MenuItem onClick={handleClose}> Hoje</MenuItem>
+                  <MenuItem onClick={handleClose}> Este Mês</MenuItem>
+                  <MenuItem onClick={handleClose}> Este Ano </MenuItem>
                 </Menu>
               )}
             </Grid>
@@ -105,11 +105,11 @@ export default function ContactCard({ avatar, contact, email, name, location, on
         <Grid size={12}>
           <Grid container spacing={gridSpacing}>
             <Grid size={6}>
-              <Typography variant="caption">Phone</Typography>
+              <Typography variant="caption">Telefone</Typography>
               <Typography variant="h6">{contact}</Typography>
             </Grid>
             <Grid size={6}>
-              <Typography variant="caption">Location</Typography>
+              <Typography variant="caption">Localização</Typography>
               <Typography variant="h6">{location}</Typography>
             </Grid>
           </Grid>

@@ -1,6 +1,6 @@
 import { Props } from 'react-apexcharts';
 
-// ==============================|| DASHBOARD - TOTAL ORDER MONTH CHART ||============================== //
+// ==============================|| DASHBOARD - TOTAL ORDER (Pedido Total) MONTH CHART ||============================== //
 
 const chartData: Props = {
   type: 'line',
@@ -39,7 +39,7 @@ const chartData: Props = {
       },
       y: {
         title: {
-          formatter: (seriesName: string) => 'Total Order'
+          formatter: (seriesName: string) => 'Pedido Total'
         }
       },
       marker: {

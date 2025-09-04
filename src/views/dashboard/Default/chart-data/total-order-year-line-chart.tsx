@@ -1,6 +1,6 @@
 import { Props } from 'react-apexcharts';
 
-// ==============================|| DASHBOARD - TOTAL ORDER YEAR CHART ||============================== //
+// ==============================|| DASHBOARD - TOTAL ORDER (Pedido Total) YEAR CHART ||============================== //
 
 const chartData: Props = {
   type: 'line',

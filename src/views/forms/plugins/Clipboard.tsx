@@ -55,7 +55,7 @@ export default function ClipboardPage() {
 
   return (
     <MainCard
-      title="Clipboard"
+      title="Área de Transferência"
       secondary={
         <SecondaryAction icon={<LinkIcon sx={{ fontSize: 'small' }} />} link="https://www.npmjs.com/package/react-copy-to-clipboard" />
       }
@@ -65,7 +65,7 @@ export default function ClipboardPage() {
           <SubCard title="Copy from TextField">
             <TextField
               fullWidth
-              label="Website"
+              label="Site URL"
               type="text"
               value={text1}
               onChange={(e) => {
@@ -75,7 +75,7 @@ export default function ClipboardPage() {
                 input: {
                   endAdornment: (
                     <InputAdornment position="end">
-                      <Tooltip title="Copy">
+                      <Tooltip title="Copiar">
                         <IconButton
                           aria-label="Copy from another element"
                           edge="end"

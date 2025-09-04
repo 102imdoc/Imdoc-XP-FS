@@ -161,7 +161,7 @@ export default function Layouts() {
               <Grid container spacing={2} sx={{ alignItems: 'center' }}>
                 <Grid sx={{ pt: { xs: 2, sm: '0 !important' } }} size={{ xs: 12, sm: 3, lg: 4 }}>
                   <InputLabel horizontal sx={{ textAlign: { xs: 'left', sm: 'right' } }}>
-                    Name :
+                    Nome :
                   </InputLabel>
                 </Grid>
                 <Grid size={{ xs: 12, sm: 9, lg: 6 }}>

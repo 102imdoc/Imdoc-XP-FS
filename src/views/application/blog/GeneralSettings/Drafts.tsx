@@ -45,7 +45,7 @@ export default function Drafts() {
     },
     {
       name: 'Understanding TypeScript',
-      publishDate: '5 September, 2022'
+      publishDate: '5 Setembro, 2025'
     }
   ];
 

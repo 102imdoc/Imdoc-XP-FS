@@ -19,10 +19,10 @@ import MainCard from 'ui-component/cards/MainCard';
 import SupportHelp from './SupportHelp';
 
 const chartsData = [
-  { data: chartData.InvoiceChartCardData1, value: '180', title: 'New' },
-  { data: chartData.InvoiceChartCardData2, value: '25,890', title: 'Paid' },
-  { data: chartData.InvoiceChartCardData3, value: '3400', title: 'Pending' },
-  { data: chartData.InvoiceChartCardData4, value: '55,865', title: 'Overdue' }
+  { data: chartData.InvoiceChartCardData1, value: '180', title: 'Novo' },
+  { data: chartData.InvoiceChartCardData2, value: '25,890', title: 'Pago' },
+  { data: chartData.InvoiceChartCardData3, value: '3400', title: 'Pedente' },
+  { data: chartData.InvoiceChartCardData4, value: '55,865', title: 'Atrasado' }
 ];
 
 // ==============================|| INVOICE DASHBOARD PAGE ||============================== //

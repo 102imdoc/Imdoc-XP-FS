@@ -29,7 +29,7 @@ export default function PersonalInformation() {
       <Grid size={{ xs: 12, sm: 6 }}>
         <FormControl fullWidth>
           <InputLabel id="demo-simple-select-label">Atividade</InputLabel>
-          <Select labelId="demo-simple-select-label" id="demo-simple-select" label="Industry" value={1}>
+          <Select labelId="demo-simple-select-label" id="demo-simple-select" label="Atividade" value={1}>
             <MenuItem value={1}>company.com</MenuItem>
             <MenuItem value={2}>company.com</MenuItem>
             <MenuItem value={3}>company.com</MenuItem>
@@ -47,8 +47,8 @@ export default function PersonalInformation() {
       </Grid>
       <Grid size={{ xs: 12, sm: 6 }}>
         <FormControl fullWidth>
-          <InputLabel id="demo-simple-select-label">Currency</InputLabel>
-          <Select labelId="demo-simple-select-label" id="demo-simple-select" label="Currency" value={1}>
+          <InputLabel id="demo-simple-select-label">Moeda</InputLabel>
+          <Select labelId="demo-simple-select-label" id="demo-simple-select" label="Moeda" value={1}>
             <MenuItem value={1}>Indian(Rs)</MenuItem>
             <MenuItem value={2}>company.com</MenuItem>
             <MenuItem value={3}>company.com</MenuItem>

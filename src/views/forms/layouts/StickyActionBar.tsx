@@ -77,7 +77,7 @@ export default function StickyActionBar() {
                     </Avatar>
                   </Grid>
                   <Grid size={{ xs: 12, sm: 9, lg: 6 }}>
-                    <Typography variant="h3">Personal Information</Typography>
+                    <Typography variant="h3">Informações Pessoais</Typography>
                     <Typography variant="body2">Sticky Action Bar Lorem Ipsum is simply</Typography>
                   </Grid>
                 </Grid>

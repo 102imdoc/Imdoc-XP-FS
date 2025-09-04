@@ -86,7 +86,7 @@ export default function ContactCardPage() {
   };
 
   return (
-    <MainCard title="Contact Cards">
+    <MainCard title="Cartão de Contato">
       <Grid container spacing={gridSpacing}>
         <Grid className="block" sx={{ display: userDetails || userEdit ? { xs: 'none', md: 'flex' } : 'flex' }} size="grow">
           <Grid container spacing={gridSpacing} sx={{ alignItems: 'center' }}>

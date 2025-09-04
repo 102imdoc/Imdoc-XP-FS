@@ -44,7 +44,7 @@ const rows = [
 
 export default function LatestCustomers() {
   return (
-    <MainCard title="Latest Customers" content={false}>
+    <MainCard title="Últimos Clientes" content={false}>
       <PerfectScrollbar style={{ height: 345, padding: 0 }}>
         <TableContainer>
           <Table>
@@ -79,7 +79,7 @@ export default function LatestCustomers() {
       <Divider />
       <CardActions sx={{ justifyContent: 'flex-end' }}>
         <Button variant="text" size="small">
-          View all Latest Customers
+          Ver Todos os Últimos Clientes
         </Button>
       </CardActions>
     </MainCard>

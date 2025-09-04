@@ -7,7 +7,7 @@ import Stack from '@mui/material/Stack';
 // project imports
 import MainCard from '../MainCard';
 
-// ===========================|| SKELETON TOTAL GROWTH BAR CHART ||=========================== //
+// ===========================|| SKELETON CRESCIMENTO TORAL BAR CHART ||=========================== //
 
 export default function ProductPlaceholder() {
   return (

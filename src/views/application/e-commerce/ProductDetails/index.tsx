@@ -99,7 +99,7 @@ export default function ProductDetails() {
                       aria-label="product description tabs example"
                       variant="scrollable"
                     >
-                      <Tab label="Description" {...a11yProps(0)} />
+                      <Tab label="Descrição" {...a11yProps(0)} />
                       <Tab
                         label={
                           <Stack direction="row" sx={{ alignItems: 'center' }}>

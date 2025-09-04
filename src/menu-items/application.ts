@@ -127,7 +127,7 @@ const application: NavItemType = {
     },
     {
       id: 'customer',
-      title: 'customer',
+      title: 'cliente',
       type: 'collapse',
       icon: icons.IconHeadphones,
       children: [

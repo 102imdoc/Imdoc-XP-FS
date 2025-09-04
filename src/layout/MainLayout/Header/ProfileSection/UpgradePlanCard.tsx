@@ -59,7 +59,7 @@ export default function UpgradePlanCard() {
               color={theme.palette.mode === ThemeMode.DARK ? 'textSecondary' : 'grey.900'}
               sx={{ opacity: theme.palette.mode === ThemeMode.DARK ? 1 : 0.6 }}
             >
-              70% discount for 1 years <br />
+              70% desconto por 1 ano <br />
               subscriptions.
             </Typography>
           </Grid>
@@ -72,7 +72,7 @@ export default function UpgradePlanCard() {
                     color="warning"
                     sx={{ boxShadow: 'none', ...theme.applyStyles('dark', { color: 'background.default' }) }}
                   >
-                    Go Premium
+                    Premium
                   </Button>
                 </AnimateButton>
               </Link>

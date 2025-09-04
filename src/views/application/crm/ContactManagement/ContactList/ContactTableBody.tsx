@@ -82,18 +82,18 @@ export default function ContactTableBody({ row, selected, handleClick }: Contact
   switch (row.status) {
     case 1:
       color = 'success';
-      label = 'Verify';
+      label = 'Verificado';
       statusIcon = <CheckCircleIcon color="success" fontSize="small" />;
       break;
     case 2:
-      label = 'Reject';
+      label = 'Rejeitado';
       color = 'error';
       statusIcon = <CancelIcon color="error" fontSize="small" />;
       break;
     case 3:
     default:
       color = 'warning';
-      label = 'New';
+      label = 'Novo';
       statusIcon = <CachedIcon color="primary" fontSize="small" />;
   }
 

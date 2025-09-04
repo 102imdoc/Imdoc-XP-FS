@@ -52,7 +52,7 @@ export default function BajajAreaChartCard() {
         </Grid>
         <Grid size={12}>
           <Typography variant="subtitle2" sx={{ color: 'grey.800' }}>
-            10% Profit
+            10% Lucro
           </Typography>
         </Grid>
       </Grid>

@@ -35,7 +35,7 @@ export default function TotalCard({ productsData, allAmounts }: any) {
                       </Grid>
                       <Grid size={6}>
                         <Typography variant="subtitle1" sx={{ textAlign: 'right' }}>
-                          Taxes (10%) :
+                          Taxas (10%) :
                         </Typography>
                       </Grid>
                       <Grid size={6}>
@@ -45,7 +45,7 @@ export default function TotalCard({ productsData, allAmounts }: any) {
                       </Grid>
                       <Grid size={6}>
                         <Typography variant="subtitle1" sx={{ textAlign: 'right' }}>
-                          Discount (5%) :
+                          Desconto (5%) :
                         </Typography>
                       </Grid>
                       <Grid size={6}>

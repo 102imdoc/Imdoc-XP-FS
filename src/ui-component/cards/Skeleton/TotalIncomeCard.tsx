@@ -6,7 +6,7 @@ import ListItemAvatar from '@mui/material/ListItemAvatar';
 import ListItemText from '@mui/material/ListItemText';
 import Skeleton from '@mui/material/Skeleton';
 
-// ==============================|| SKELETON - TOTAL INCOME DARK/LIGHT CARD ||============================== //
+// ==============================|| SKELETON - TOTAL INCOME (Renda) DARK/LIGHT CARD ||============================== //
 
 export default function TotalIncomeCard() {
   return (

@@ -58,7 +58,7 @@ export default function Login() {
                   <Grid>
                     <Stack sx={{ justifyContent: { xs: 'center', md: 'flex-start' }, textAlign: { xs: 'center', md: 'inherit' } }}>
                       <Typography gutterBottom variant={downMD ? 'h3' : 'h2'} sx={{ color: 'secondary.main' }}>
-                        Hi, Welcome Back
+                        Olá, bem-vindo de volta
                       </Typography>
                       <Typography color="textPrimary" gutterBottom variant="h4">
                         Login in to your account

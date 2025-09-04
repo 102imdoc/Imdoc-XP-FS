@@ -196,7 +196,7 @@ function EnhancedTableToolbar({ numSelected }: EnhancedTableToolbarProps) {
       )}
       <Box sx={{ flexGrow: 1 }} />
       {numSelected > 0 && (
-        <Tooltip title="Delete">
+        <Tooltip title="Excluir">
           <IconButton size="large">
             <DeleteIcon fontSize="small" />
           </IconButton>

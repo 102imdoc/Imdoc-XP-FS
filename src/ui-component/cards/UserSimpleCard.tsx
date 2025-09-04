@@ -139,9 +139,9 @@ export default function UserSimpleCard({ avatar, name, status }: UserSimpleCardP
             </Grid>
             <Grid>
               {status === 'Active' ? (
-                <Chip label="Active" size="small" color="success" />
+                <Chip label="Ativo" size="small" color="success" />
               ) : (
-                <Chip label="Rejected" size="small" color="error" />
+                <Chip label="Rejeitado" size="small" color="error" />
               )}
             </Grid>
           </Grid>

@@ -105,7 +105,7 @@ export default function Analytics() {
                         600
                       </Typography>
                       <Typography variant="subtitle2" align="center">
-                        NETWORK
+                        REDE
                       </Typography>
                     </Grid>
                   </Grid>
@@ -122,7 +122,7 @@ export default function Analytics() {
                         3550
                       </Typography>
                       <Typography variant="subtitle2" align="center">
-                        RETURNS
+                        VISITAS
                       </Typography>
                     </Grid>
                   </Grid>

@@ -103,7 +103,7 @@ export default function Filter({ rows, setRows }: Props) {
           </Tooltip>
         </Stack>
         <FormControl fullWidth size="small" sx={{ width: 147 }}>
-          <InputLabel id="demo-simple-select-label">Select Month</InputLabel>
+          <InputLabel id="demo-simple-select-label">Escolha o Mês</InputLabel>
           <Select
             labelId="demo-simple-select-label"
             id="demo-simple-select"
@@ -111,8 +111,8 @@ export default function Filter({ rows, setRows }: Props) {
             value={selectValue}
             label="Select Month"
           >
-            <MenuItem value={1}>Last Month</MenuItem>
-            <MenuItem value={2}>This Month</MenuItem>
+            <MenuItem value={1}>Último Mês</MenuItem>
+            <MenuItem value={2}>Este Mês</MenuItem>
           </Select>
         </FormControl>
       </Stack>
